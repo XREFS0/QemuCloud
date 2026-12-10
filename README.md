@@ -46,7 +46,7 @@ disk resizing, and both GUI and headless modes.
 | AlmaLinux 9 | — |
 | Rocky Linux 9 | — |
 
-> The list lives in the `OS_OPTIONS` array at the bottom of `vm-manager.sh` — easy to extend.
+> The list lives in the `OS_OPTIONS` array at the bottom of `QemuCloud.sh` — easy to extend.
 
 ---
 
@@ -82,10 +82,10 @@ Optional (for GUI mode): a desktop session with GTK/QEMU display support.
 ## ![Installation](https://img.shields.io/badge/INSTALLATION-6f42c1?style=for-the-badge)
 
 ```bash
-git clone https://github.com/<your-username>/qemu-vm-manager.git
-cd qemu-vm-manager
-chmod +x vm-manager.sh
-./vm-manager.sh
+git clone https://github.com/XREFS0/QemuCloud.git
+cd QemuCloud
+chmod +x QemuCloud.sh
+./QemuCloud.sh
 ```
 
 ---
@@ -95,7 +95,7 @@ chmod +x vm-manager.sh
 Run the script and pick from the menu:
 
 ```bash
-./vm-manager.sh
+./QemuCloud.sh
 ```
 
 Main menu:
@@ -116,7 +116,7 @@ VM configuration files and disk images are stored in `~/vms` by default.
 Override the location with an environment variable:
 
 ```bash
-VM_DIR=/data/vms ./vm-manager.sh
+VM_DIR=/data/vms ./QemuCloud.sh
 ```
 
 ### Connecting to a running VM
@@ -145,7 +145,7 @@ ssh -p 2222 ubuntu@localhost
 
 ```
 .
-├── vm-manager.sh   # the manager script
+├── QemuCloud.sh   # the manager script
 └── README.md       # this file
 ```
 
